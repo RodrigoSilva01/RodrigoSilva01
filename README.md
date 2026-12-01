@@ -1,31 +1,45 @@
+<!-- Banner Cyberpunk Minimalista no Topo -->
 <div align="center">
-
-  <h1>Hi there, I'm Rodrigo Silva</h1>
-  <p>Programming Student • Python, Web Development & Worldbuilding Tools</p>
-
-  <p>
-    <img src="https://shields.io" alt="Python"/>
-    <img src="https://shields.io" alt="HTML5"/>
-    <img src="https://shields.io" alt="CSS3"/>
-    <img src="https://shields.io" alt="JavaScript"/>
-    <img src="https://shields.io" alt="Git"/>
-  </p>
-
+  <img width="100%" src="https://vercel.app" alt="Banner"/>
 </div>
 
----
-
-### About Me
-
-* Currently studying **Python** (data structures, functions, and desktop GUI with `customtkinter`) and **Front-End Web Development**.
-* Building small practical tools and applications to support my **worldbuilding** projects.
-* Always learning through hands-on projects and consistent daily commits.
-
----
-
+<!-- Texto com animação de digitação -->
 <div align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</div>
 
-  <img height="165em" src="https://vercel.app" alt="GitHub Stats"/>
-  <img height="165em" src="https://vercel.app" alt="Top Languages"/>
+<br/>
 
+<!-- Plaquinhas clicáveis para seus repositórios -->
+<div align="center">
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="Python"/>
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="HTML5"/>
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="CSS3"/>
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="JavaScript"/>
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="CustomTkinter"/>
+  </a>
+</div>
+
+<br/>
+
+### ⚡ About Me
+
+* 💻 Currently studying **Python** (data structures, functions, and desktop GUI) and **Front-End Web Development**.
+* 🪙 Creator of **[KroDen](https://github.com)** — a cyberpunk/medieval currency converter built for worldbuilding.
+* 🚀 Focused on learning by building real, functional projects.
+
+<br/>
+
+<!-- Gráfico de Sequência e Contribuições (Servidor Estável) -->
+<div align="center">
+  <img src="https://demolab.com" alt="GitHub Streak"/>
 </div>
