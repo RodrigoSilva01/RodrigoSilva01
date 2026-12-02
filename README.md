@@ -1,53 +1,43 @@
 <div align="center">
 
-# `RODRIGO SILVA | PYTHON & FRONT-END`
+<!-- BANNER DINÂMICO KRODEN THEME -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=14161f&height=200&section=header&text=RODRIGO%20SILVA&fontSize=40&fontColor=e11d48&animation=twinkling&fontAlignY=38&desc=Python%20%7C%20Front-End%20Developer%20%7C%20Creator%20of%20KroDen&descSize=16&descAlignY=62&descColor=d4af37" width="100%" alt="Header Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=E11D48&center=true&vCenter=true&width=620&lines=RODRIGO+SILVA;Python+%7C+CustomTkinter+%7C+HTML5+CSS3+JS;Estudos+Pessoais+%26+Curso+em+Video" alt="Typing Banner" />
+<br/>
 
-</div>
+<!-- TYPING ANIMATION -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=E11D48&center=true&vcenter=true&width=520&lines=Building+KroDen+Currency+Exchange+Protocol;Desktop+GUI+Developement+%7C+CustomTkinter;Python+%2B+Front-End+Web+Developer" alt="Typing SVG" />
+</a>
 
----
+<br/><br/>
 
-### `MISSION: CODE, UI & PRACTICAL LOGIC`
-
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_PROJECTS-0b0c10?style=for-the-badge&labelColor=14161f&color=d4af37" alt="Status" />
-<img src="https://img.shields.io/badge/TRACK-PYTHON+%26+WEB-0b0c10?style=for-the-badge&labelColor=14161f&color=e11d48" alt="Track" />
-<img src="https://img.shields.io/badge/ORIGIN-BRAZIL-0b0c10?style=for-the-badge&labelColor=14161f&color=38bdf8" alt="Origin" />
-
----
-
-### `NEURAL INTERFACE (TECH STACK)`
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,vscode,git,github&theme=dark" alt="Tech Stack" />
-  <img src="https://img.shields.io/badge/CUSTOMTKINTER-E11D48?style=for-the-badge&logoColor=white" alt="CustomTkinter" />
-  <img src="https://img.shields.io/badge/PYINSTALLER-D4AF37?style=for-the-badge&logoColor=black" alt="PyInstaller" />
-</p>
-
----
-
-### `SYSTEM ANALYSIS`
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RodrigoSilva01&theme=dark&background=14161f&border=262a3a&stroke=e11d48&ring=e11d48&fire=d4af37&currStreakLabel=e11d48" alt="GitHub Streak" />
+<!-- TECH BADGES (CUSTOM KRODEN PALETTE: CRIMSON & GOLD) -->
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![CustomTkinter](https://img.shields.io/badge/GUI-CustomTkinter-e11d48?style=for-the-badge&logo=python&logoColor=white)](https://github.com/TomSchimansky/CustomTkinter)
+[![JavaScript](https://img.shields.io/badge/JavaScript-d4af37?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 </div>
 
+<br/>
+
+```sys.status --location="Brazil" --protocol="KroDen_v2.0"```
+
+### ⚡ [SYSTEM_LOG] :: About Me
+
+- 💻 **Core Focus:** Estudante de Ciência da Computação / Programação focado no desenvolvimento de sistemas desktop robustos em **Python** e aplicações interativas na Web com **HTML5, CSS3 e JavaScript**.
+- 🛠️ **Engineering & GUI:** Foco em arquitetura limpa, separação de lógica de negócios e interfaces nativas usando **CustomTkinter** com compilação executável (`PyInstaller`).
+- ⚔️ **Worldbuilding & Dev:** Apaixonado pela união de design conceitual e lógica de programação.
+
 ---
 
-### `DATABASE CLASSIFIED (PROJECTS & STUDIES)`
+### ❖ [FEATURED_PROJECT] :: KroDen Currency Exchange Terminal
 
-* **`KroDen`:** Terminal de câmbio unificado entre **Krona** e **Denar (`Đ`)** em **CustomTkinter**, com modos `KRONA ➔ DENAR`, `DENAR ➔ TROCO` e `DENAR ➔ MATRIZ`, atalho `Enter` e executável para Windows.
-* **`Front-End & Web`:** Páginas, layouts e exercícios desenvolvidos nas aulas do **Curso em Vídeo** e em práticas pessoais com **HTML5, CSS3 e JavaScript**.
-* **`Python & Scripts`:** Exercícios, lógica aplicada, utilitários e experimentos pessoais construídos em **Python**.
+> **KroDen** é um protocolo de câmbio bidirecional entre duas economias continentais fictícias: as moedas físicas de metal medievais (**Krona**) e o sistema digital/cédulas da civilização cibernética (**Denar - Đ**).
 
----
-
-### `ENCRYPTED CONNECTION`
-
-<div align="center">
-
-<img src="https://profile-counter.glitch.me/RodrigoSilva01/count.svg" alt="Profile Views" />
-
-</div>
+```text
+====================================================================
+ [RATES] :: 1 Kr Ouro = Đ 200.00 | 1 Kr Prata = Đ 10.00 | Xelim = Đ 1.00
+====================================================================
