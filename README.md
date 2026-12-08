@@ -39,10 +39,32 @@ class Developer:
 
 ## Current focus
 
-- Backend e desenvolvimento de APIs
-- Automação de processos com Python
-- Bancos de dados e persistência
-- Testes e boas práticas de software
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=fastapi" width="45" alt="FastAPI"/>
+      <br><b>Backend</b>
+      <br><sub>REST APIs</sub>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=py" width="45" alt="Python"/>
+      <br><b>Automation</b>
+      <br><sub>Python scripts</sub>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=postgres" width="45" alt="PostgreSQL"/>
+      <br><b>Databases</b>
+      <br><sub>SQL</sub>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=githubactions" width="45" alt="GitHub Actions"/>
+      <br><b>Quality</b>
+      <br><sub>Testing</sub>
+    </td>
+  </tr>
+</table>
+</div>
 
 ---
 
