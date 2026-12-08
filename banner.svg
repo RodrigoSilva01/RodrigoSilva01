@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="360" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+<title id="title">Rodrigo Silva</title><desc id="desc">Code, systems, creativity. Software development and problem solving.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#0c0c10"/><stop offset="1" stop-color="#201219"/></linearGradient></defs>
+<rect width="760" height="180" rx="4" fill="url(#bg)"/><rect width="5" height="180" fill="#d43d61"/>
+<path d="M530 0L470 180M550 0L490 180" stroke="#d43d61" opacity=".14"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="32" y="38" font-family="monospace" font-size="10" letter-spacing="3" fill="#d43d61">CODE / SYSTEMS / CREATIVITY</text><text x="29" y="99" font-size="47" font-weight="600" fill="#f4f1f2">Rodrigo Silva</text><text x="32" y="130" font-size="14" fill="#b7a7af">Software development &amp; problem solving.</text></g>
+<g transform="translate(635 90)" fill="none"><circle r="65" stroke="#d43d61" opacity=".2"/><circle r="52" stroke="#d43d61" opacity=".5"/><path d="M0 -37L32 -18V18L0 37L-32 18V-18Z" stroke="#d43d61"/><path d="M-42 42L42 -42" stroke="#d43d61" stroke-width="2"/><circle r="4" fill="#e58a9e"/></g></svg>
