@@ -1,56 +1,59 @@
 <div align="center">
-  <img src="./neural-architect-banner.svg"
-       alt="Rodrigo Silva"
-       width="100%">
+  <img src="./neural-architect-banner.svg" alt="Rodrigo Silva" width="100%">
 </div>
-# Rodrigo Silva
 
-**Turning ideas into software.**
+<br>
 
-`Python` · `Backend` · `Automation` · `Creative Development`
+<div align="center">
 
----
+  ![Status](https://img.shields.io/badge/STATUS-LEARNING_%26_BUILDING-242A3B?style=flat-square&labelColor=1E102E)
+  ![Focus](https://img.shields.io/badge/FOCUS-PYTHON-242A3B?style=flat-square&labelColor=1E102E)
+  ![Location](https://img.shields.io/badge/LOCATION-BRAZIL-242A3B?style=flat-square&labelColor=1E102E)
 
-### Sobre mim
+</div>
 
-Sou um desenvolvedor em formação, interessado em transformar 
-ideias em soluções através da programação.
+## `01 //` About me
 
-Atualmente, concentro meus estudos em Python, automação e 
-desenvolvimento backend. Gosto de explorar a relação entre 
-criatividade, lógica e tecnologia, construindo projetos que 
-me desafiam a compreender como as coisas funcionam.
+Sou um desenvolvedor em formação, movido pela curiosidade de entender como sistemas funcionam e como ideias podem se transformar em software.
 
-Além da programação, tenho interesse em worldbuilding, 
-design de sistemas e criação de universos fictícios.
+Meu foco atual é Python, automação e desenvolvimento backend. Também tenho interesse em criação de universos fictícios, design de sistemas e projetos que conectam lógica e imaginação.
 
-### Tecnologias
+Este espaço reúne meus estudos, experimentos e projetos pessoais, registrando minha evolução como desenvolvedor.
 
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
+## `02 //` Tech stack
 
-### Projeto em destaque
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=80BCE7)
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=AC91F4)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=AC91F4)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=AC91F4)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=80BCE7)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=80BCE7)
 
-**[KroDen — Currency Exchange](https://github.com/RodrigoSilva01/kroden-app)**
+## `03 //` Featured project
 
-Uma ferramenta de conversão monetária para universos 
-fictícios, unindo programação, sistemas econômicos 
-e worldbuilding.
+### [KroDen — Currency Exchange](https://github.com/RodrigoSilva01/kroden-app)
 
-`Python` · `Projeto pessoal` · `Em desenvolvimento`
+Aplicação desktop para conversão de moedas fictícias, desenvolvida como um experimento que conecta programação, economia e worldbuilding.
 
-### Em desenvolvimento
+`Python` · `CustomTkinter` · `Worldbuilding`
 
-- Fundamentos de programação e arquitetura de software
-- Automação de processos com Python
-- APIs e bancos de dados
-- Projetos autorais e resolução de problemas
+O projeto explora conceitos de lógica de programação, manipulação de dados e construção de interfaces gráficas.
+
+[Explore repository →](https://github.com/RodrigoSilva01/kroden-app)
+
+## `04 //` Current focus
+
+| Area | Focus |
+| :--- | :--- |
+| Python | Fundamentos e boas práticas |
+| Automation | Scripts e produtividade |
+| Backend | APIs e bancos de dados |
+| Software quality | Testes e organização de código |
 
 ---
 
 <div align="center">
-  <sub>Curiosity is where every project begins.</sub>
+  <sub>
+    [ SYSTEM STATUS: CONTINUOUS DEVELOPMENT ]
+  </sub>
 </div>
