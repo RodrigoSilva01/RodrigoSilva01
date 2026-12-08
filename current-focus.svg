@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="164" viewBox="0 0 840 164">
+
+  <g fill="#161B22" stroke="#30363D">
+    <rect x="1" y="1" width="413" height="76" rx="8"/>
+    <rect x="426" y="1" width="413" height="76" rx="8"/>
+    <rect x="1" y="87" width="413" height="76" rx="8"/>
+    <rect x="426" y="87" width="413" height="76" rx="8"/>
+  </g>
+
+  <!-- Backend -->
+  <g transform="translate(16 27)"
+     stroke="#839BB3" stroke-width="1.8"
+     fill="none" stroke-linecap="round">
+    <rect x="0" y="0" width="23" height="9" rx="2"/>
+    <rect x="0" y="14" width="23" height="9" rx="2"/>
+    <path d="M5 4.5h1 M5 18.5h1"/>
+  </g>
+
+  <!-- Automation -->
+  <g transform="translate(442 27)"
+     stroke="#839BB3" stroke-width="1.8"
+     fill="none" stroke-linecap="round"
+     stroke-linejoin="round">
+    <rect width="24" height="24" rx="4"/>
+    <path d="M5 7l5 5-5 5 M13 17h6"/>
+  </g>
+
+  <!-- Databases -->
+  <g transform="translate(16 113)"
+     stroke="#839BB3" stroke-width="1.8"
+     fill="none" stroke-linecap="round">
+    <ellipse cx="12" cy="4" rx="10" ry="4"/>
+    <path d="M2 4v16a10 4 0 0 0 20 0V4"/>
+    <path d="M2 12a10 4 0 0 0 20 0"/>
+  </g>
+
+  <!-- Software quality -->
+  <g transform="translate(442 113)"
+     stroke="#839BB3" stroke-width="1.8"
+     fill="none" stroke-linecap="round"
+     stroke-linejoin="round">
+    <path d="M8 0h10 M10 0v8L3 21
+             Q2 24 6 24H20Q24 24 23 21L16 8V0
+             M7 16h12"/>
+  </g>
+
+  <!-- Titles -->
+  <g font-family="Arial, sans-serif"
+     font-size="16" fill="#E6EDF3">
+
+    <text x="55" y="32">Backend</text>
+    <text x="480" y="32">Automation</text>
+    <text x="55" y="118">Databases</text>
+    <text x="480" y="118">Software quality</text>
+
+  </g>
+
+  <!-- Descriptions -->
+  <g font-family="Arial, sans-serif"
+     font-size="15" fill="#C9D1D9">
+
+    <text x="55" y="57">REST APIs &amp; application logic</text>
+    <text x="480" y="57">Python scripts &amp; workflows</text>
+    <text x="55" y="143">SQL &amp; data management</text>
+    <text x="480" y="143">Testing &amp; clean code</text>
+
+  </g>
+
+</svg>
