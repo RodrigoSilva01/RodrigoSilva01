@@ -45,13 +45,13 @@ class Developer:
 
 ---
 
-## Selected project
+## Selected projects
 
-### [KroDen — Currency Exchange](https://github.com/RodrigoSilva01/kroden-app)
-
-Conversor de moedas fictícias que conecta programação, economia e worldbuilding.
-
-`Python` · `CustomTkinter` · `Projeto pessoal`
+<p align="center">
+  <a href="https://github.com/RodrigoSilva01/kroden-app">
+    <img src="./project-kroden.svg" width="100%" alt="KroDen — Currency Exchange"/>
+  </a>
+</p>
 
 [Ver todos os repositórios →](https://github.com/RodrigoSilva01?tab=repositories)
 
