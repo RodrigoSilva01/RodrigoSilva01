@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="178" viewBox="0 0 840 178">
+
+  <rect x="1" y="1" width="838" height="176"
+        rx="8" fill="#161B22" stroke="#30363D"/>
+
+  <!-- Repository icon -->
+  <g transform="translate(22 20)"
+     stroke="#839BB3" stroke-width="1.7"
+     fill="none" stroke-linejoin="round">
+    <rect width="22" height="25" rx="2"/>
+    <path d="M5 0V25 M10 7H17 M10 12H17"/>
+  </g>
+
+  <!-- Project title -->
+  <text x="58" y="29"
+        font-family="Arial, sans-serif"
+        font-size="20" font-weight="600"
+        fill="#9DB4CA">
+    KroDen — Currency Exchange
+  </text>
+
+  <text x="58" y="50"
+        font-family="monospace"
+        font-size="12" fill="#8B949E">
+    PERSONAL PROJECT / DESKTOP APPLICATION
+  </text>
+
+  <!-- Divider -->
+  <path d="M22 66H818" stroke="#30363D"/>
+
+  <!-- Description -->
+  <g font-family="Arial, sans-serif"
+     font-size="15" fill="#C9D1D9">
+    <text x="22" y="91">
+      Conversor de moedas fictícias que conecta programação,
+    </text>
+    <text x="22" y="112">
+      sistemas econômicos e worldbuilding.
+    </text>
+  </g>
+
+  <!-- Technology tags -->
+  <rect x="22" y="135" width="77" height="25"
+        rx="4" fill="#21262D"/>
+
+  <text x="60" y="152" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="12" fill="#9DB4CA">
+    Python
+  </text>
+
+  <rect x="108" y="135" width="112" height="25"
+        rx="4" fill="#21262D"/>
+
+  <text x="164" y="152" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="12" fill="#9DB4CA">
+    CustomTkinter
+  </text>
+
+  <!-- Repository indicator -->
+  <circle cx="638" cy="147" r="4" fill="#839BB3"/>
+
+  <text x="650" y="152"
+        font-family="Arial, sans-serif"
+        font-size="12" fill="#9DB4CA">
+    View repository ↗
+  </text>
+
+</svg>
