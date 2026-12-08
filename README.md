@@ -60,15 +60,9 @@ Conversor de moedas fictícias que conecta programação, economia e worldbuildi
 
 ## GitHub overview
 
-<div align="center">
-
-  <img width="49%" src="./metrics/stats.svg"
-       alt="GitHub Statistics" />
-
-  <img width="49%" src="./metrics/languages.svg"
-       alt="Most Used Languages" />
-
-</div>
+<p align="center">
+  <img width="48%" src="./metrics/stats.svg" alt="GitHub Stats" /> <img width="48%" src="./metrics/languages.svg" alt="Top Languages" />
+</p>
 
 ---
 
