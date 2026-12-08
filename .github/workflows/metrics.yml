@@ -1,0 +1,40 @@
+name: Update GitHub Metrics
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate statistics
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=RodrigoSilva01&show_icons=true&hide_rank=true&bg_color=0d1117&title_color=9db4ca&text_color=c9d1d9&icon_color=839bb3&border_color=30363d
+          path: metrics/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate languages
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=RodrigoSilva01&layout=compact&bg_color=0d1117&title_color=9db4ca&text_color=c9d1d9&border_color=30363d
+          path: metrics/languages.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit metrics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metrics/*.svg
+          git diff --cached --quiet || git commit -m "Update GitHub metrics"
+          git push
