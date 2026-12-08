@@ -39,40 +39,9 @@ class Developer:
 
 ## Current focus
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="190">
-      <img src="https://api.iconify.design/lucide/server.svg?color=%23839BB3" width="38" alt="Backend"/>
-      <br><br>
-      <b>Backend</b>
-      <br>
-      <sub>REST APIs</sub>
-    </td>
-    <td align="center" width="190">
-      <img src="https://api.iconify.design/lucide/terminal.svg?color=%23839BB3" width="38" alt="Automation"/>
-      <br><br>
-      <b>Automation</b>
-      <br>
-      <sub>Python scripts</sub>
-    </td>
-    <td align="center" width="190">
-      <img src="https://api.iconify.design/lucide/database.svg?color=%23839BB3" width="38" alt="Databases"/>
-      <br><br>
-      <b>Databases</b>
-      <br>
-      <sub>SQL & persistence</sub>
-    </td>
-    <td align="center" width="190">
-      <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%23839BB3" width="38" alt="Quality"/>
-      <br><br>
-      <b>Quality</b>
-      <br>
-      <sub>Testing & clean code</sub>
-    </td>
-  </tr>
-</table>
-</div>
+<p align="center">
+  <img src="./current-focus.svg" width="100%" alt="Backend, Automation, Databases and Software quality"/>
+</p>
 
 ---
 
