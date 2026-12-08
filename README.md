@@ -6,54 +6,47 @@
 
 <div align="center">
 
-  ![Status](https://img.shields.io/badge/STATUS-LEARNING_%26_BUILDING-242A3B?style=flat-square&labelColor=1E102E)
-  ![Focus](https://img.shields.io/badge/FOCUS-PYTHON-242A3B?style=flat-square&labelColor=1E102E)
-  ![Location](https://img.shields.io/badge/LOCATION-BRAZIL-242A3B?style=flat-square&labelColor=1E102E)
+**Rodrigo Silva**  
+`Python` · `Backend` · `Automation`
+
+*Building at the intersection of logic and imagination.*
 
 </div>
 
-## `01 //` About me
+---
 
-Sou um desenvolvedor em formação, movido pela curiosidade de entender como sistemas funcionam e como ideias podem se transformar em software.
+## About me
 
-Meu foco atual é Python, automação e desenvolvimento backend. Também tenho interesse em criação de universos fictícios, design de sistemas e projetos que conectam lógica e imaginação.
+Sou um desenvolvedor em formação, focado em Python, automação e desenvolvimento backend.
 
-Este espaço reúne meus estudos, experimentos e projetos pessoais, registrando minha evolução como desenvolvedor.
+Gosto de explorar como ideias podem se transformar em sistemas, unindo lógica, criatividade e tecnologia em projetos de estudo e projetos autorais.
 
-## `02 //` Tech stack
+## Tech stack
 
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=80BCE7)
 ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=AC91F4)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=AC91F4)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=AC91F4)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=AC91F4)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=80BCE7)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=80BCE7)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3)
 
-## `03 //` Featured project
+## Featured project
 
 ### [KroDen — Currency Exchange](https://github.com/RodrigoSilva01/kroden-app)
 
-Aplicação desktop para conversão de moedas fictícias, desenvolvida como um experimento que conecta programação, economia e worldbuilding.
+Aplicação para conversão de moedas fictícias, conectando programação, economia e worldbuilding.
 
 `Python` · `CustomTkinter` · `Worldbuilding`
 
-O projeto explora conceitos de lógica de programação, manipulação de dados e construção de interfaces gráficas.
+## Current focus
 
-[Explore repository →](https://github.com/RodrigoSilva01/kroden-app)
-
-## `04 //` Current focus
-
-| Area | Focus |
-| :--- | :--- |
-| Python | Fundamentos e boas práticas |
-| Automation | Scripts e produtividade |
-| Backend | APIs e bancos de dados |
-| Software quality | Testes e organização de código |
+- Python fundamentals and good practices
+- Automation scripts
+- Backend development
+- APIs and databases
 
 ---
 
 <div align="center">
-  <sub>
-    [ SYSTEM STATUS: CONTINUOUS DEVELOPMENT ]
-  </sub>
+  <sub>system status // learning & building</sub>
 </div>
