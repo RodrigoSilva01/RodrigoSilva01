@@ -42,25 +42,33 @@ class Developer:
 <div align="center">
 <table>
   <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=fastapi" width="45" alt="FastAPI"/>
-      <br><b>Backend</b>
-      <br><sub>REST APIs</sub>
+    <td align="center" width="190">
+      <img src="https://api.iconify.design/lucide/server.svg?color=%23839BB3" width="38" alt="Backend"/>
+      <br><br>
+      <b>Backend</b>
+      <br>
+      <sub>REST APIs</sub>
     </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=py" width="45" alt="Python"/>
-      <br><b>Automation</b>
-      <br><sub>Python scripts</sub>
+    <td align="center" width="190">
+      <img src="https://api.iconify.design/lucide/terminal.svg?color=%23839BB3" width="38" alt="Automation"/>
+      <br><br>
+      <b>Automation</b>
+      <br>
+      <sub>Python scripts</sub>
     </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=postgres" width="45" alt="PostgreSQL"/>
-      <br><b>Databases</b>
-      <br><sub>SQL</sub>
+    <td align="center" width="190">
+      <img src="https://api.iconify.design/lucide/database.svg?color=%23839BB3" width="38" alt="Databases"/>
+      <br><br>
+      <b>Databases</b>
+      <br>
+      <sub>SQL & persistence</sub>
     </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=githubactions" width="45" alt="GitHub Actions"/>
-      <br><b>Quality</b>
-      <br><sub>Testing</sub>
+    <td align="center" width="190">
+      <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%23839BB3" width="38" alt="Quality"/>
+      <br><br>
+      <b>Quality</b>
+      <br>
+      <sub>Testing & clean code</sub>
     </td>
   </tr>
 </table>
