@@ -62,21 +62,11 @@ Conversor de moedas fictícias que conecta programação, economia e worldbuildi
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=RodrigoSilva01&show_icons=true&hide_border=true&bg_color=0d1117&title_color=9FB3C8&text_color=C9D1D9&icon_color=8FA8C6&hide_rank=true&include_all_commits=true" />
+  <img width="49%" src="./metrics/stats.svg"
+       alt="GitHub Statistics" />
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoSilva01&layout=compact&hide_border=true&bg_color=0d1117&title_color=9FB3C8&text_color=C9D1D9" />
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=RodrigoSilva01&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8FA8C6&fire=8FA8C6&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
-
-</div>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RodrigoSilva01&bg_color=0d1117&color=C9D1D9&line=8FA8C6&point=9FB3C8&area=true&hide_border=true" />
+  <img width="49%" src="./metrics/languages.svg"
+       alt="Most Used Languages" />
 
 </div>
 
