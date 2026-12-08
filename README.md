@@ -1,31 +1,32 @@
 <div align="center">
-  <img src="./neural-architect-animated.gif" alt="Rodrigo Silva — Neural Architect" width="100%">
+  <img src="./banner.svg" alt="Rodrigo Silva — Python, Backend e Automação" width="100%">
 </div>
 
 ### `01 //` About
 
-Sou desenvolvedor em formação, com foco em Python, automação e backend. Gosto de entender como sistemas funcionam e explorar ideias por meio de projetos próprios, unindo programação, lógica e criatividade.
-
-Atualmente, estudo APIs, bancos de dados e boas práticas de desenvolvimento.
+Sou desenvolvedor em formação, interessado em entender como sistemas funcionam e transformar ideias em software. Meu foco atual é Python, automação e desenvolvimento backend, com estudos em APIs, bancos de dados e boas práticas de programação.
 
 ### `02 //` Technologies
 
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=80BCE7)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=AC91F4)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=AC91F4)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=AC91F4)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=80BCE7)
+![Python](https://img.shields.io/badge/Python-16181D?style=for-the-badge&logo=python&logoColor=E6C766)
+![HTML5](https://img.shields.io/badge/HTML5-16181D?style=for-the-badge&logo=html5&logoColor=E6C766)
+![CSS3](https://img.shields.io/badge/CSS3-16181D?style=for-the-badge&logo=css&logoColor=E6C766)
+![JavaScript](https://img.shields.io/badge/JavaScript-16181D?style=for-the-badge&logo=javascript&logoColor=E6C766)
+![Git](https://img.shields.io/badge/Git-16181D?style=for-the-badge&logo=git&logoColor=E11D48)
 
 ### `03 //` Selected project
 
-**[KroDen — Currency Exchange](https://github.com/RodrigoSilva01/kroden-app)**
-
-Conversor de moedas fictícias, criado como projeto de aprendizado para explorar lógica de programação e interfaces gráficas no contexto de worldbuilding.
-
-`Python` · `CustomTkinter`
-
----
+<table>
+<tr>
+<td width="110" align="center"><a href="https://github.com/RodrigoSilva01/kroden-app"><img src="./kroden-logo.jpg" width="88" alt="Logo KroDen"></a></td>
+<td>
+<strong><a href="https://github.com/RodrigoSilva01/kroden-app">KroDen — Currency Exchange</a></strong><br>
+Conversor de moedas fictícias, criado para explorar lógica de programação e interfaces gráficas no contexto de worldbuilding.<br><br>
+<code>Python</code> · <code>CustomTkinter</code> · Projeto pessoal
+</td>
+</tr>
+</table>
 
 <div align="center">
-  <sub>LEARNING // BUILDING // ITERATING</sub>
+  <img src="./footer.svg" alt="" width="100%">
 </div>
