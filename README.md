@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/neural-architect-banner.svg"
+  <img src="./neural-architect-banner.svg"
        alt="Rodrigo Silva"
        width="100%">
 </div>
